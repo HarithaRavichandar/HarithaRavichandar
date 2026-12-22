@@ -1,30 +1,27 @@
 <div align="center">
 
-<details>
-<summary>
-  <img src="./assets/haritha-peek.gif" width="235" alt="Haritha's animated peeking avatar" />
-  <br />
-  <sub>Click to say hello</sub>
-</summary>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/haritha-hero.png" />
+  <img src="./assets/haritha-hero.gif" width="100%" alt="Haritha R — AI/ML Engineer and Applied AI Researcher. Open to full-time roles and internships. Building AI from research to real-world systems." />
+</picture>
 
-<p><strong>Hey! I'm Haritha 👋</strong><br />Thanks for stopping by. Explore my AI projects and research below!</p>
+<details>
+<summary><strong>Say hello 👋</strong></summary>
+
+<p>Hey! I'm Haritha. Thanks for stopping by — explore my AI projects and research below.</p>
 
 </details>
 
-# Haritha R
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1800&color=A989F8&center=true&vCenter=true&width=650&height=48&lines=Generative+AI+%26+Intelligent+Applications;Deep+Learning+%26+Applied+Research;From+Ideas+to+Working+AI+Systems" alt="Generative AI, intelligent applications, deep learning and applied research" />
 
-**AI/ML Engineer · Applied AI Researcher**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1800&color=5494DF&center=true&vCenter=true&width=650&height=48&lines=Building+AI+from+research+to+real-world+systems;Generative+AI+%26+Intelligent+Applications;Deep+Learning+%26+Applied+Research" alt="Building AI from research to real-world systems" />
-
-<a href="https://haritha-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/haritharavichandar30"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://drive.google.com/file/d/1b0ykmIRXlydMjCsODxZ8lu92lyD2s9D1/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-<a href="mailto:haritharavichander@gmail.com"><img src="https://img.shields.io/badge/Email-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://haritha-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/haritharavichandar30"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://drive.google.com/file/d/1b0ykmIRXlydMjCsODxZ8lu92lyD2s9D1/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<a href="mailto:haritharavichander@gmail.com"><img src="https://img.shields.io/badge/Email-4A4169?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## About Me
 
@@ -37,7 +34,7 @@ My work spans voice-based AI applications, LLM-powered workflows, recommendation
 - **Research:** One peer-reviewed journal publication and three published patent applications
 - **Open to:** Full-time and internship opportunities in AI/ML engineering, Generative AI and applied research
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -69,7 +66,7 @@ An NLP-driven incident classification and prioritization system combining multil
 
 `Python` `DistilBERT` `VADER` `MongoDB` `Streamlit` `PyDeck`
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## Professional Experience
 
@@ -80,7 +77,7 @@ An NLP-driven incident classification and prioritization system combining multil
 - Built engagement prediction and ranking pipelines with feature engineering and MMR-based re-ranking to improve recommendation relevance and diversity.
 - Achieved **70% accuracy** and an **F1-score of 0.82** on the engagement prediction task.
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## Research & Publications
 
@@ -102,7 +99,7 @@ A unified multi-source framework for five-class ROP classification, combining ad
 | Domain-Adaptive Multi-Stage Retinopathy of Prematurity Diagnosis using Attention-Enhanced Deep Learning | `202641007493` · 2026 |
 | Multi-Stage Deep Learning Framework for Rice Leaf Disease and Nutrient Deficiency Diagnosis | `202641031018` · 2026 |
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## Technical Stack
 
@@ -143,7 +140,7 @@ REST APIs · Pydantic · SQLAlchemy · Pytest
 
 Feature engineering · ETL pipelines · Data profiling · Model evaluation
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## Currently Exploring
 
@@ -152,7 +149,7 @@ Feature engineering · ETL pipelines · Data profiling · Model evaluation
 - LLM evaluation and reliable AI application development
 - Advanced deep learning and scalable ML systems
 
----
+<img src="./assets/section-divider.png" width="100%" alt="" />
 
 ## GitHub Activity
 
