@@ -21,7 +21,10 @@
 
 </div>
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+<img src="./assets/panels/about.png" width="100%" alt="About Me — Final-year Integrated M.Tech CSE (Data Science) student at VIT, CGPA 8.83, graduating May 2027, one journal publication and three published patent applications." />
+
+<details>
+<summary><strong>About me · text version</strong></summary>
 
 ## About Me
 
@@ -34,7 +37,12 @@ My work spans voice-based AI applications, LLM-powered workflows, recommendation
 - **Research:** One peer-reviewed journal publication and three published patent applications
 - **Open to:** Full-time and internship opportunities in AI/ML engineering, Generative AI and applied research
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
+
+<img src="./assets/panels/projects.png" width="100%" alt="Featured Projects — RealtyVoice AI, ROP detection, Intent-Aware ETL Orchestration Framework, Civic Sentinel." />
+
+<details>
+<summary><strong>Project details · text version</strong></summary>
 
 ## Featured Projects
 
@@ -66,7 +74,12 @@ An NLP-driven incident classification and prioritization system combining multil
 
 `Python` `DistilBERT` `VADER` `MongoDB` `Streamlit` `PyDeck`
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
+
+<img src="./assets/panels/experience.png" width="100%" alt="Professional Experience — AI/ML Engineer Intern at SyncHubb Technologies, July–October 2025, 80+ behavioral features, 70% accuracy and 0.82 F1-score." />
+
+<details>
+<summary><strong>Internship details · text version</strong></summary>
 
 ## Professional Experience
 
@@ -77,7 +90,16 @@ An NLP-driven incident classification and prioritization system combining multil
 - Built engagement prediction and ranking pipelines with feature engineering and MMR-based re-ranking to improve recommendation relevance and diversity.
 - Achieved **70% accuracy** and an **F1-score of 0.82** on the engagement prediction task.
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
+
+<img src="./assets/panels/research.png" width="100%" alt="Research &amp; Publications — Frontiers in Artificial Intelligence, 2026, cross-device multi-stage retinopathy of prematurity classification." />
+
+[Read the publication on Frontiers](https://doi.org/10.3389/frai.2026.1956092) · DOI: `10.3389/frai.2026.1956092`
+
+<img src="./assets/panels/patents.png" width="100%" alt="Published Patent Applications — 202541105099 (2025), 202641007493 (2026), and 202641031018 (2026)." />
+
+<details>
+<summary><strong>Publication and patent details · text version</strong></summary>
 
 ## Research & Publications
 
@@ -99,7 +121,12 @@ A unified multi-source framework for five-class ROP classification, combining ad
 | Domain-Adaptive Multi-Stage Retinopathy of Prematurity Diagnosis using Attention-Enhanced Deep Learning | `202641007493` · 2026 |
 | Multi-Stage Deep Learning Framework for Rice Leaf Disease and Nutrient Deficiency Diagnosis | `202641031018` · 2026 |
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
+
+<img src="./assets/panels/skills.png" width="100%" alt="Technical Stack — Programming languages, AI and deep learning, backend and application development, data and databases." />
+
+<details>
+<summary><strong>Full technical stack · text version</strong></summary>
 
 ## Technical Stack
 
@@ -140,7 +167,12 @@ REST APIs · Pydantic · SQLAlchemy · Pytest
 
 Feature engineering · ETL pipelines · Data profiling · Model evaluation
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
+
+<img src="./assets/panels/learning.png" width="100%" alt="Currently Exploring — Generative AI, agentic workflows, RAG and vector databases, LLM evaluation, reliable AI applications, advanced deep learning and scalable ML." />
+
+<details>
+<summary><strong>Learning interests · text version</strong></summary>
 
 ## Currently Exploring
 
@@ -149,14 +181,10 @@ Feature engineering · ETL pipelines · Data profiling · Model evaluation
 - LLM evaluation and reliable AI application development
 - Advanced deep learning and scalable ML systems
 
-<img src="./assets/section-divider.png" width="100%" alt="" />
+</details>
 
-## GitHub Activity
+<img src="./assets/panels/activity.png" width="100%" alt="GitHub Activity" />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarithaRavichandar&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarithaRavichandar&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarithaRavichandar&theme=tokyonight" alt="Haritha's GitHub contribution activity" width="100%" />
-  </picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarithaRavichandar&theme=tokyonight" alt="Haritha's GitHub contribution activity" width="100%" />
 </div>
